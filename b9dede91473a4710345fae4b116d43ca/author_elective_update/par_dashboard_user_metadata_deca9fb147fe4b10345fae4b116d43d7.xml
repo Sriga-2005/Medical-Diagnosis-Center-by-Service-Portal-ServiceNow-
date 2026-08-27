@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata">
+    <par_dashboard_user_metadata action="DELETE">
+        <background_color/>
+        <cache_expiration_time>0</cache_expiration_time>
+        <card_bg_image/>
+        <created_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user>
+        <created_on>2026-08-20 08:30:13</created_on>
+        <dashboard display_value="Health Reports Dashboard">d2ca1fb147fe4b10345fae4b116d43ed</dashboard>
+        <edit_locked>{"sysId":"6816f79cc0a8016401c5a33be04be441","name":"System Administrator","avatar":"a5d3c898c3222010ae17dd981840dd8b.iix?t=small","lockedOn":"1787217282630"}</edit_locked>
+        <enable_data_cache>false</enable_data_cache>
+        <include_custom_insights>true</include_custom_insights>
+        <include_insight_sentiment>true</include_insight_sentiment>
+        <include_key_contributors>true</include_key_contributors>
+        <include_kpi_signals>true</include_kpi_signals>
+        <include_predictive_target>true</include_predictive_target>
+        <include_predictive_thresholds>true</include_predictive_thresholds>
+        <include_process_mining>true</include_process_mining>
+        <include_severity>true</include_severity>
+        <include_target>true</include_target>
+        <include_thresholds>true</include_thresholds>
+        <include_trends>true</include_trends>
+        <include_widget_notification>true</include_widget_notification>
+        <last_deactivated_on/>
+        <last_updated_on>2026-08-20 08:30:13</last_updated_on>
+        <po_project_id_list/>
+        <refresh_information>false</refresh_information>
+        <refresh_interval>-1</refresh_interval>
+        <requested_by_user/>
+        <schedule_repetition>false</schedule_repetition>
+        <show_ai_insights_panel>true</show_ai_insights_panel>
+        <show_ai_summary>true</show_ai_summary>
+        <show_insights_panel>true</show_insights_panel>
+        <sys_class_name>par_dashboard_user_metadata</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-20 08:30:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>deca9fb147fe4b10345fae4b116d43d7</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_update_name>par_dashboard_user_metadata_deca9fb147fe4b10345fae4b116d43d7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-20 09:14:42</sys_updated_on>
+        <updated_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</updated_by_user>
+        <use_custom_tab_colors>false</use_custom_tab_colors>
+        <widgets_margin>$now-global-space--sm</widgets_margin>
+    </par_dashboard_user_metadata>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</application>
+        <file_path/>
+        <instance_id>6d84c95d93e84758d9f6ddd548373cd6</instance_id>
+        <instance_name>dev393644</instance_name>
+        <name>par_dashboard_user_metadata_deca9fb147fe4b10345fae4b116d43d7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata"><par_dashboard_user_metadata action="INSERT_OR_UPDATE"><background_color/><cache_expiration_time>0</cache_expiration_time><card_bg_image/><created_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user><created_on>2026-08-20 08:30:13</created_on><dashboard display_value="Health Reports Dashboard">d2ca1fb147fe4b10345fae4b116d43ed</dashboard><edit_locked>{"sysId":"6816f79cc0a8016401c5a33be04be441","name":"System Administrator","avatar":"a5d3c898c3222010ae17dd981840dd8b.iix?t=small","lockedOn":"1787217282630"}</edit_locked><enable_data_cache>false</enable_data_cache><include_custom_insights>true</include_custom_insights><include_insight_sentiment>true</include_insight_sentiment><include_key_contributors>true</include_key_contributors><include_kpi_signals>true</include_kpi_signals><include_predictive_target>true</include_predictive_target><include_predictive_thresholds>true</include_predictive_thresholds><include_process_mining>true</include_process_mining><include_severity>true</include_severity><include_target>true</include_target><include_thresholds>true</include_thresholds><include_trends>true</include_trends><include_widget_notification>true</include_widget_notification><last_deactivated_on/><last_updated_on>2026-08-20 08:30:13</last_updated_on><po_project_id_list/><refresh_information>false</refresh_information><refresh_interval>-1</refresh_interval><requested_by_user/><schedule_repetition>false</schedule_repetition><show_ai_insights_panel>true</show_ai_insights_panel><show_ai_summary>true</show_ai_summary><show_insights_panel>true</show_insights_panel><sys_class_name>par_dashboard_user_metadata</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-20 08:30:13</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>deca9fb147fe4b10345fae4b116d43d7</sys_id><sys_mod_count>14</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package><sys_policy/><sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope><sys_update_name>par_dashboard_user_metadata_deca9fb147fe4b10345fae4b116d43d7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-20 09:14:42</sys_updated_on><updated_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</updated_by_user><use_custom_tab_colors>false</use_custom_tab_colors><widgets_margin>$now-global-space--sm</widgets_margin></par_dashboard_user_metadata></record_update>]]></payload>
+        <payload_hash>-1027942902</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>7ddede91473a4710345fae4b116d43ec</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-20 09:14:42</sys_created_on>
+        <sys_id>f5f4a33947328b10345fae4b116d430a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a01e73867c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-20 09:14:42</sys_updated_on>
+        <type>PAR Dashboard Metadata</type>
+        <update_guid>b5f4a339e2328b103fc311ad3cbedf09</update_guid>
+        <update_guid_history>b5f4a339e2328b103fc311ad3cbedf09:-1027942902,f1f4a339d7328b10852df91fac7c7304:-1746078484,95f4aff582328b10bac3fdf388bcbea1:1000970719,edd46ff5fb328b106e7fa6f017f43ded:-94729115,e5d4ebf59f328b10c73c3871ac552d6e:-1475991811,25a4e7f5de328b10804978278e9a4fe4:2095773375,61a4e7f50d328b10e728aead1749d2df:64332268,81a467f557328b106f9bfee5dcd2ede5:1000970719,d554afb508328b10fa01187f4239d800:1036482564,dd542fb5da328b10847c751a21f01f47:591312099,7ee22bf160328b1056e8278be8067fab:1000970719,3030ab7d9dfe4b103ee0c6a877bf67d4:836037474,30302ff1f5fe4b100283a8571126b222:1026062791,161ed77918fe4b102bee592d24425aee:1000970719,12ca9fb1f3fe4b1099248f3e207a46da:-260319090</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">95566fb947328b10345fae4b116d4378</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-20 09:20:40</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_user_metadata">par_dashboard_user_metadata</sys_db_object>
+        <sys_id>30c980190f704c009c8067e1b2900000</sys_id>
+        <sys_metadata>deca9fb147fe4b10345fae4b116d43d7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_scope_delete display_value="">53e7599b7de54cc2bec6d60e36a7dd04</sys_scope_delete>
+        <sys_update_name>par_dashboard_user_metadata_deca9fb147fe4b10345fae4b116d43d7</sys_update_name>
+        <sys_update_version display_value="par_dashboard_user_metadata_deca9fb147fe4b10345fae4b116d43d7">f5f4a33947328b10345fae4b116d430a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-20 09:20:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

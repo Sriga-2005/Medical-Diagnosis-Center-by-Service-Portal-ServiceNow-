@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column">
+    <sp_column action="DELETE">
+        <aria_label/>
+        <class_name/>
+        <order>31</order>
+        <semantic_tag/>
+        <size>1</size>
+        <size_lg/>
+        <size_sm/>
+        <size_xs/>
+        <sp_row display_value="1">45ac5621473ac710345fae4b116d4380</sp_row>
+        <sys_class_name>sp_column</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-19 09:21:59</sys_created_on>
+        <sys_id>760d9661473ac710345fae4b116d43be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>31</sys_name>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_update_name>sp_column_760d9661473ac710345fae4b116d43be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-19 09:21:59</sys_updated_on>
+    </sp_column>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</application>
+        <file_path/>
+        <instance_id>6d84c95d93e84758d9f6ddd548373cd6</instance_id>
+        <instance_name>dev393644</instance_name>
+        <name>sp_column_760d9661473ac710345fae4b116d43be</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column"><sp_column action="INSERT_OR_UPDATE"><aria_label/><class_name/><order>31</order><semantic_tag/><size>1</size><size_lg/><size_sm/><size_xs/><sp_row display_value="1">45ac5621473ac710345fae4b116d4380</sp_row><sys_class_name>sp_column</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-19 09:21:59</sys_created_on><sys_id>760d9661473ac710345fae4b116d43be</sys_id><sys_mod_count>0</sys_mod_count><sys_name>31</sys_name><sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package><sys_policy/><sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope><sys_update_name>sp_column_760d9661473ac710345fae4b116d43be</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-19 09:21:59</sys_updated_on></sp_column></record_update>]]></payload>
+        <payload_hash>-32297812</payload_hash>
+        <record_name>31</record_name>
+        <reverted_from/>
+        <source>7ddede91473a4710345fae4b116d43ec</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-19 09:21:59</sys_created_on>
+        <sys_id>b60d9661473ac710345fae4b116d43c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a01953d4f60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-19 09:21:59</sys_updated_on>
+        <type>Column</type>
+        <update_guid>760d9661483ac710289ba47fa6d8c2c0</update_guid>
+        <update_guid_history>760d9661483ac710289ba47fa6d8c2c0:-32297812</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="31">4d2d1e61473ac710345fae4b116d43b6</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-19 09:22:25</sys_created_on>
+        <sys_db_object display_value="" name="sp_column">sp_column</sys_db_object>
+        <sys_id>0efb42b2edea4da4848beab190c34949</sys_id>
+        <sys_metadata>760d9661473ac710345fae4b116d43be</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>31</sys_name>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_scope_delete display_value="">53e7599b7de54cc2bec6d60e36a7dd04</sys_scope_delete>
+        <sys_update_name>sp_column_760d9661473ac710345fae4b116d43be</sys_update_name>
+        <sys_update_version display_value="sp_column_760d9661473ac710345fae4b116d43be">b60d9661473ac710345fae4b116d43c1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-19 09:22:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

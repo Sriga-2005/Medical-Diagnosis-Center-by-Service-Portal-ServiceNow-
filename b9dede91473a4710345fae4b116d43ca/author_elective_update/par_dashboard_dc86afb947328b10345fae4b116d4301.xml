@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="DELETE">
+        <active>true</active>
+        <base_dashboard/>
+        <certified>false</certified>
+        <description/>
+        <experience/>
+        <grid>48</grid>
+        <name>Health Reports Dashboard.</name>
+        <ready_to_migrate>Not Applicable</ready_to_migrate>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-20 09:21:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dc86afb947328b10345fae4b116d4301</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Health Reports Dashboard.</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_update_name>par_dashboard_dc86afb947328b10345fae4b116d4301</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-20 09:21:25</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</application>
+        <file_path/>
+        <instance_id>6d84c95d93e84758d9f6ddd548373cd6</instance_id>
+        <instance_name>dev393644</instance_name>
+        <name>par_dashboard_dc86afb947328b10345fae4b116d4301</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard"><par_dashboard action="INSERT_OR_UPDATE"><active>true</active><base_dashboard/><certified>false</certified><description/><experience/><grid>48</grid><name>Health Reports Dashboard.</name><ready_to_migrate>Not Applicable</ready_to_migrate><sys_class_name>par_dashboard</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-20 09:21:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>dc86afb947328b10345fae4b116d4301</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Health Reports Dashboard.</sys_name><sys_overrides/><sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package><sys_policy/><sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope><sys_update_name>par_dashboard_dc86afb947328b10345fae4b116d4301</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-20 09:21:25</sys_updated_on><sys_ux_app_config/><sys_ux_app_route/><sys_ux_macroponent/><sys_ux_screen/><sys_ux_screen_type/></par_dashboard></record_update>]]></payload>
+        <payload_hash>1372304711</payload_hash>
+        <record_name>Health Reports Dashboard.</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-20 09:37:36</sys_created_on>
+        <sys_id>9d3a6bb147728b10345fae4b116d4388</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a01e887e8b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-20 09:37:36</sys_updated_on>
+        <type>PAR Dashboard</type>
+        <update_guid>5d3a6bb156728b10f7abba94de8ebe88</update_guid>
+        <update_guid_history>5d3a6bb156728b10f7abba94de8ebe88:1372304711</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Health Reports Dashboard.">993a6bb147728b10345fae4b116d4389</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-20 09:37:37</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard">par_dashboard</sys_db_object>
+        <sys_id>2ffa65ae0a43475a8335b80a69e54829</sys_id>
+        <sys_metadata>dc86afb947328b10345fae4b116d4301</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Health Reports Dashboard.</sys_name>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_scope_delete display_value="">53e7599b7de54cc2bec6d60e36a7dd04</sys_scope_delete>
+        <sys_update_name>par_dashboard_dc86afb947328b10345fae4b116d4301</sys_update_name>
+        <sys_update_version display_value="par_dashboard_dc86afb947328b10345fae4b116d4301">9d3a6bb147728b10345fae4b116d4388</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-20 09:37:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

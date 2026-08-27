@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="110e7255473e4710345fae4b116d43da" label="REPORT TABLE" max_length="40" name="x_1989363_medica_0_report_table" type="collection">
+        <element label="Findings" max_length="65536" name="findings" type="html"/>
+        <element label="Appointment" max_length="32" name="appointment" reference="x_1989363_medica_0_appointment_table" type="reference"/>
+        <element label="Report Date" max_length="255" name="report_date" type="glide_date_time"/>
+        <element label="Report File" max_length="255" name="report_file" type="file_attachment"/>
+        <element label="Patient" max_length="32" name="patient" reference="x_1989363_medica_0_patient_table" type="reference"/>
+        <element label="Verified By" max_length="32" name="verified_by" reference="sys_user" type="reference"/>
+        <element label="Report Number" max_length="40" name="report_number" type="string"/>
+        <index name="index">
+            <element name="appointment"/>
+        </index>
+        <index name="index2">
+            <element name="patient"/>
+        </index>
+        <index name="index3">
+            <element name="verified_by"/>
+        </index>
+    </element>
+</database>

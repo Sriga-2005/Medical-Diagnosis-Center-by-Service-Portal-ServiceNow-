@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0c5ae299477a4710345fae4b116d43b6" label="Patient Table" max_length="40" name="x_1989363_medica_0_patient_table" type="collection">
+        <element choice="1" label="Gender" max_length="255" name="gender" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Other" sequence="2" value="Other"/>
+                <element inactive_on_update="false" label="Female" sequence="1" value="Female"/>
+                <element inactive_on_update="false" label="Male" sequence="0" value="Male"/>
+            </choice>
+        </element>
+        <element label="Phone Number" max_length="40" name="phone_number" type="string"/>
+        <element label="Patient ID" max_length="40" name="patient_id" type="string"/>
+        <element label="Email" max_length="40" name="email" type="string"/>
+        <element label="Address" max_length="40" name="address" type="string"/>
+        <element label="Last Name" max_length="40" name="last_name" type="string"/>
+        <element display="true" label="First Name" max_length="40" name="first_name" type="string"/>
+        <element label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element label="DateOf Birth" max_length="255" name="dateof_birth" type="glide_date"/>
+        <index name="index">
+            <element name="user"/>
+        </index>
+    </element>
+</database>
