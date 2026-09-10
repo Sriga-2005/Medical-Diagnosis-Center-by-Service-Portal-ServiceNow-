@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New section 1" section_id="4aefb259473e4710345fae4b116d43e4" sys_domain="global" table="x_1989363_medica_0_report_table" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>findings</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-18 17:15:49</sys_created_on>
+            <sys_id>4aeff259473e4710345fae4b116d4314</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1989363_medica_0_report_table" sys_domain="global" view="Default view">4aefb259473e4710345fae4b116d43e4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-18 17:15:49</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New section 1</caption>
+            <header>false</header>
+            <name>x_1989363_medica_0_report_table</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-18 17:15:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4aefb259473e4710345fae4b116d43e4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1989363_medica_0_report_table</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+            <sys_update_name>sys_ui_section_4aefb259473e4710345fae4b116d43e4</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-18 17:15:49</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</application>
+        <file_path/>
+        <instance_id>6d84c95d93e84758d9f6ddd548373cd6</instance_id>
+        <instance_name>dev393644</instance_name>
+        <name>sys_ui_section_4aefb259473e4710345fae4b116d43e4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New section 1" section_id="4aefb259473e4710345fae4b116d43e4" sys_domain="global" table="x_1989363_medica_0_report_table" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>findings</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-18 17:15:49</sys_created_on><sys_id>4aeff259473e4710345fae4b116d4314</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1989363_medica_0_report_table" sys_domain="global" view="Default view">4aefb259473e4710345fae4b116d43e4</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-18 17:15:49</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New section 1</caption><header>false</header><name>x_1989363_medica_0_report_table</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-18 17:15:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4aefb259473e4710345fae4b116d43e4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1989363_medica_0_report_table</sys_name><sys_overrides/><sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package><sys_policy/><sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope><sys_update_name>sys_ui_section_4aefb259473e4710345fae4b116d43e4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-18 17:15:49</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1045810137</payload_hash>
+        <record_name>REPORT TABLE</record_name>
+        <reverted_from/>
+        <source>7ddede91473a4710345fae4b116d43ec</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 17:15:49</sys_created_on>
+        <sys_id>4eeff259473e4710345fae4b116d4317</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a015df49260000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 17:15:49</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>02eff259723e471039f9b9c7c32ba317</update_guid>
+        <update_guid_history>02eff259723e471039f9b9c7c32ba317:1045810137</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 17:16:08</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>204f0d085b8f42328a5ea228608d4f39</sys_id>
+        <sys_metadata>4aefb259473e4710345fae4b116d43e4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New section 1</sys_name>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_parent display_value="REPORT TABLE">110e7255473e4710345fae4b116d43da</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_scope_delete display_value="">53e7599b7de54cc2bec6d60e36a7dd04</sys_scope_delete>
+        <sys_update_name>sys_ui_section_4aefb259473e4710345fae4b116d43e4</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_4aefb259473e4710345fae4b116d43e4">4eeff259473e4710345fae4b116d4317</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 17:16:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

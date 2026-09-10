@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="fb8c669d477a4710345fae4b116d4328" label=" APPOINTMENT TABLE" max_length="40" name="x_1989363_medica_0_appointment_table" type="collection">
+        <element label="Notes" max_length="40" name="notes" type="string"/>
+        <element label="Patient" max_length="32" name="patient" reference="x_1989363_medica_0_patient_table" type="reference"/>
+        <element label="Approved By" max_length="32" name="approved_by" reference="sys_user" type="reference"/>
+        <element label="Refund Amount" max_length="20" name="refund_amount" type="currency"/>
+        <element label="Total Amount" max_length="20" name="total_amount" type="currency"/>
+        <element label="Rejection Reason" max_length="40" name="rejection_reason" type="string"/>
+        <element label="Created By" max_length="32" name="created_by" reference="sys_user" type="reference"/>
+        <element choice="1" label="Payment Status" max_length="255" name="payment_status" type="choice">
+            <choice/>
+        </element>
+        <element label="Email" max_length="40" name="email" type="string"/>
+        <element label="Approval Date" max_length="255" name="approval_date" type="glide_date_time"/>
+        <element label="Slot Time" max_length="40" name="slot_time" type="string"/>
+        <element label="Confirmation Sent" max_length="255" name="confirmation_sent" type="boolean"/>
+        <element label="Scheduled Date" max_length="255" name="scheduled_date" type="glide_date_time"/>
+        <element choice="1" label="Status" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Confirmed" sequence="1" value="confirmed"/>
+                <element inactive_on_update="false" label="Scheduled" sequence="0" value="scheduled"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="4" value="cancelled"/>
+                <element inactive_on_update="false" label="InProgress" sequence="3" value="inprogress"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+            </choice>
+        </element>
+        <element label="Appointment Number" max_length="40" name="appointment_number" type="string"/>
+        <element label="Test" max_length="40" name="test" reference="x_1989363_medica_0_diagnostic_test" type="reference"/>
+        <element choice="1" label="Approval Status" max_length="255" name="approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="Cancelled"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="Completed"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="Pending"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="Approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="Rejected"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="approved_by"/>
+        </index>
+        <index name="index2">
+            <element name="created_by"/>
+        </index>
+        <index name="index3">
+            <element name="patient"/>
+        </index>
+    </element>
+</database>

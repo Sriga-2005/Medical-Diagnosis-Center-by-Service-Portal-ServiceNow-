@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c857329547fa4710345fae4b116d4390" label=" DIAGNOSTIC TEST" max_length="40" name="x_1989363_medica_0_diagnostic_test" type="collection">
+        <element choice="1" label="Test Duration" max_length="255" name="test_duration" type="integer">
+            <choice/>
+        </element>
+        <element label="Test Code" max_length="40" name="test_code" type="string"/>
+        <element choice="1" label="Category" max_length="255" name="category" type="choice">
+            <choice>
+                <element inactive="true" inactive_on_update="true" label="Scan" sequence="1" value="Scan"/>
+                <element inactive_on_update="false" label="Pathology" sequence="3" value="Pathology"/>
+                <element inactive_on_update="false" label="BloodTest" sequence="0" value="BloodTest"/>
+                <element inactive_on_update="false" label="CT Scan" sequence="6" value="CT Scan"/>
+                <element inactive="true" inactive_on_update="true" label="-TBDTARGET-x_1989363_medica_0_diagnostic_test" sequence="0" value="-TBDTARGET-x_1989363_medica_0_diagnostic_test"/>
+                <element inactive_on_update="false" label="Cardiology" sequence="2" value="Cardiology"/>
+                <element inactive_on_update="false" label="MRI" sequence="5" value="MRI"/>
+                <element inactive_on_update="false" label="Other" sequence="7" value="Other"/>
+                <element inactive_on_update="false" label="Radiology" sequence="1" value="Radiology"/>
+                <element inactive="true" inactive_on_update="true" label="CT" sequence="2" value="CT"/>
+                <element inactive_on_update="false" label="Ultrasound" sequence="4" value="Ultrasound"/>
+            </choice>
+        </element>
+        <element label="Active" max_length="255" name="active" type="boolean"/>
+        <element display="true" label="Test Name" max_length="40" name="test_name" type="string"/>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element label="Price" max_length="20" name="price" type="currency"/>
+    </element>
+</database>

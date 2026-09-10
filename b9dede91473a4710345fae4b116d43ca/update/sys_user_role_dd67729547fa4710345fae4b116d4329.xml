@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>ZJs4OpSu0pHIcDrWIQ3uWzrnOrzNmv6dxdOpE+vvhbE=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1989363_medica_0._diagnostic_test_user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>_diagnostic_test_user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 16:38:38</sys_created_on>
+        <sys_id>dd67729547fa4710345fae4b116d4329</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1989363_medica_0._diagnostic_test_user</sys_name>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_update_name>sys_user_role_dd67729547fa4710345fae4b116d4329</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 16:38:38</sys_updated_on>
+    </sys_user_role>
+</record_update>

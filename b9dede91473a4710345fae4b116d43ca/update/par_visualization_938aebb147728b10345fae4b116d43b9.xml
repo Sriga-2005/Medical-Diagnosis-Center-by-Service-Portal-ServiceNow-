@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="Vertical bar">23051643b7e03010097cb81cde11a910</macroponent>
+        <name>Appointments Reports</name>
+        <properties>{"selectedElements":[],"chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"refreshRequest":"","showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"dataPassthrough":null,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","sharedContext":null,"colors":{},"filterConfigurations":"@state.parFilters","componentId":"a8609rp5","filterPerMetric":[],"sortBy":"value","configVersion":"23.0.0-ci-SNAPSHOT","colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":" APPOINTMENT TABLE","sourceType":"table","tableOrViewName":"x_1989363_medica_0_appointment_table","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE5ODkzNjNfbWVkaWNhXzBfYXBwb2ludG1lbnRfdGFibGUxNzg3MjE4Nzg5MTE4","dataCategories":["trend","group","simple"]}],"metrics":[{"dataSource":"dGFibGV4XzE5ODkzNjNfbWVkaWNhXzBfYXBwb2ludG1lbnRfdGFibGUxNzg3MjE4Nzg5MTE4","id":"ZEdGaWJHVjRYekU1T0Rrek5qTmZiV1ZrYVdOaFh6QmZZWEJ3YjJsdWRHMWxiblJmZEdGaWJHVXhOemczTWpFNE56ZzVNVEU0MTc4NzIxODc5MjQ3MQ==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"description":null,"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE5ODkzNjNfbWVkaWNhXzBfYXBwb2ludG1lbnRfdGFibGUxNzg3MjE4Nzg5MTE4","groupByField":"status","isRange":false,"isChoice":true,"isPaBucket":false}],"disableRanges":false,"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false},{"groupBy":[{"dataSource":"dGFibGV4XzE5ODkzNjNfbWVkaWNhXzBfYXBwb2ludG1lbnRfdGFibGUxNzg3MjE4Nzg5MTE4","groupByField":"approval_status","isRange":false,"isChoice":true,"isPaBucket":false}],"disableRanges":false}]}</properties>
+        <requested_by/>
+        <required_translations>[{"comment":"","message":" APPOINTMENT TABLE","code":"PAR_COMPONENT.938aebb147728b10345fae4b116d43b9"},{"comment":"","message":"No data available.","code":"PAR_COMPONENT.938aebb147728b10345fae4b116d43b9"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_COMPONENT.938aebb147728b10345fae4b116d43b9"}]</required_translations>
+        <scheduled_count>0</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-20 09:39:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>938aebb147728b10345fae4b116d43b9</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Appointments Reports</sys_name>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_update_name>par_visualization_938aebb147728b10345fae4b116d43b9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-20 09:48:55</sys_updated_on>
+        <type>bar</type>
+    </par_visualization>
+</record_update>

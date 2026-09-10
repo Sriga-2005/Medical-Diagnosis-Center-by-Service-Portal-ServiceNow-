@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="APPOINTMENT TABLE">81cf9e15473a4710345fae4b116d43e5</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>APPOINTMENT TABLEs</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1989363_medica_0_appointment_table</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1989363_medica_0.appointment_table_user</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 14:55:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c1cf9e15473a4710345fae4b116d43ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>APPOINTMENT TABLEs</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_update_name>sys_app_module_c1cf9e15473a4710345fae4b116d43ed</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 14:55:24</sys_updated_on>
+        <timeline_page/>
+        <title>APPOINTMENT TABLEs</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</application>
+        <file_path/>
+        <instance_id>6d84c95d93e84758d9f6ddd548373cd6</instance_id>
+        <instance_name>dev393644</instance_name>
+        <name>sys_app_module_c1cf9e15473a4710345fae4b116d43ed</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="APPOINTMENT TABLE">81cf9e15473a4710345fae4b116d43e5</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>APPOINTMENT TABLEs</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_1989363_medica_0_appointment_table</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_1989363_medica_0.appointment_table_user</roles><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-18 14:55:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c1cf9e15473a4710345fae4b116d43ed</sys_id><sys_mod_count>0</sys_mod_count><sys_name>APPOINTMENT TABLEs</sys_name><sys_overrides/><sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package><sys_policy/><sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope><sys_update_name>sys_app_module_c1cf9e15473a4710345fae4b116d43ed</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-18 14:55:24</sys_updated_on><timeline_page/><title>APPOINTMENT TABLEs</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-1099982119</payload_hash>
+        <record_name>APPOINTMENT TABLEs</record_name>
+        <reverted_from/>
+        <source>7ddede91473a4710345fae4b116d43ec</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 14:55:24</sys_created_on>
+        <sys_id>c5cf9e15473a4710345fae4b116d43f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0155eb90b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 14:55:24</sys_updated_on>
+        <type>Module</type>
+        <update_guid>85cf9e15283a47101849955c52794af3</update_guid>
+        <update_guid_history>85cf9e15283a47101849955c52794af3:-1099982119</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="APPOINTMENT TABLEs">c95aa699477a4710345fae4b116d4358</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 15:41:33</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>69be712c112c446084d7ac27ff3b7010</sys_id>
+        <sys_metadata>c1cf9e15473a4710345fae4b116d43ed</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>APPOINTMENT TABLEs</sys_name>
+        <sys_package display_value="Medical Diagnosis Center" source="x_1989363_medica_0">b9dede91473a4710345fae4b116d43ca</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Medical Diagnosis Center">b9dede91473a4710345fae4b116d43ca</sys_scope>
+        <sys_scope_delete display_value="">53e7599b7de54cc2bec6d60e36a7dd04</sys_scope_delete>
+        <sys_update_name>sys_app_module_c1cf9e15473a4710345fae4b116d43ed</sys_update_name>
+        <sys_update_version display_value="sys_app_module_c1cf9e15473a4710345fae4b116d43ed">c5cf9e15473a4710345fae4b116d43f4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 15:41:33</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
